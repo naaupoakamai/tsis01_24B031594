@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Personal website of Abilda Azamat, software engineering student at KBTU." />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>Abilda Azamat — Software Engineering Student</title>
+    <link rel="stylesheet" href="./style.css" />
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skipLink">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#intro" class="brand" data-i18n="brand">Abilda Azamat</a>
+
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="#education" data-i18n="nav.education">Education</a></li>
+            <li><a href="#subjects" data-i18n="nav.subjects">Subjects</a></li>
+            <li><a href="#activities" data-i18n="nav.activities">Activities</a></li>
+            <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+            <li><a href="#plans" data-i18n="nav.plans">Plans</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-testid="lang-kk" data-lang="kk" aria-pressed="false">KK</button>
+          <button type="button" data-testid="lang-ru" data-lang="ru" aria-pressed="false">RU</button>
+          <button type="button" data-testid="lang-en" data-lang="en" aria-pressed="true">EN</button>
+        </div>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          data-testid="menu"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span class="menu-toggle__bar" aria-hidden="true"></span>
+          <span class="menu-toggle__bar" aria-hidden="true"></span>
+          <span class="menu-toggle__bar" aria-hidden="true"></span>
+          <span class="visually-hidden" data-i18n="menu.toggle">Toggle menu</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" data-section="intro" id="intro">
+        <div class="container hero-inner">
+          <p class="hero-eyebrow" data-i18n="intro.eyebrow">Software engineering student</p>
+          <h1 data-i18n="intro.heading">Hi, I'm Abilda Azamat</h1>
+          <p class="hero-lead" data-i18n="intro.lead">
+            A third-year Information Systems student at KBTU. I enjoy turning
+            ideas into working software — from databases to web interfaces.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#projects" data-i18n="intro.ctaProjects">See my projects</a>
+            <a class="btn btn--ghost" href="#contact" data-i18n="intro.ctaContact">Get in touch</a>
+          </div>
+          <p class="hero-note" data-i18n="intro.note">
+            This site is available in Kazakh, Russian, and English — use the
+            switcher in the header at any time.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" data-section="education" id="education">
+        <div class="container">
+          <h2 data-i18n="education.heading">Education</h2>
+          <div class="card-grid">
+            <article class="card">
+              <p class="card-tag" data-i18n="education.universityTag">University</p>
+              <h3>KBTU — Kazakh-British Technical University</h3>
+              <p data-i18n="education.universityBody">
+                Bachelor's degree in Information Systems, enrolled in 2024 and
+                currently in my third year of study.
+              </p>
+            </article>
+            <article class="card">
+              <p class="card-tag" data-i18n="education.schoolTag">Previous school</p>
+              <h3 data-i18n="education.schoolTitle">Secondary education</h3>
+              <p data-i18n="education.schoolBody">
+                I completed my secondary education before enrolling at KBTU,
+                where I first became interested in programming and mathematics.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" data-section="subjects" id="subjects">
+        <div class="container">
+          <h2 data-i18n="subjects.heading">Completed subjects</h2>
+          <p class="section-lead" data-i18n="subjects.lead">
+            University courses I have completed so far, as part of the
+            Information Systems program.
+          </p>
+          <ul class="chip-list">
+            <li data-i18n="subjects.s1">Algorithms and Data Structures</li>
+            <li data-i18n="subjects.s2">Databases and SQL</li>
+            <li data-i18n="subjects.s3">Object-Oriented Programming</li>
+            <li data-i18n="subjects.s4">Computer Networks</li>
+            <li data-i18n="subjects.s5">Web and Software Engineering</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" data-section="activities" id="activities">
+        <div class="container">
+          <h2 data-i18n="activities.heading">Activities and hobbies</h2>
+          <div class="card-grid card-grid--three">
+            <article class="card">
+              <h3 data-i18n="activities.h1Title">Hackathons and meetups</h3>
+              <p data-i18n="activities.h1Body">
+                I take part in student hackathons and tech meetups to practice
+                teamwork and build small projects under time pressure.
+              </p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="activities.h2Title">Self-learning</h3>
+              <p data-i18n="activities.h2Body">
+                Outside of university I study web development through
+                documentation, free online courses, and open-source code.
+              </p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="activities.h3Title">Hobbies</h3>
+              <p data-i18n="activities.h3Body">
+                In my free time I enjoy photography, chess, and long walks —
+                things that help me keep a clear head.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" data-section="projects" id="projects">
+        <div class="container">
+          <h2 data-i18n="projects.heading">Selected projects</h2>
+          <p class="section-lead" data-i18n="projects.lead">
+            A small selection of study and personal projects. Public links will
+            be added as these projects are published.
+          </p>
+          <div class="card-grid card-grid--three">
+            <article class="card">
+              <h3 data-i18n="projects.p1Title">University schedule web app</h3>
+              <p data-i18n="projects.p1Body">
+                A web prototype for viewing and filtering a class schedule,
+                built with HTML, CSS, and JavaScript, with data stored in a
+                local database.
+              </p>
+              <p class="card-meta" data-i18n="projects.p1Meta">Web · JavaScript · SQL</p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="projects.p2Title">Library database project</h3>
+              <p data-i18n="projects.p2Body">
+                A relational database design for a small library: schema,
+                SQL queries, and a simple command-line interface for the
+                course project in databases.
+              </p>
+              <p class="card-meta" data-i18n="projects.p2Meta">Databases · SQL</p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="projects.p3Title">Personal website</h3>
+              <p data-i18n="projects.p3Body">
+                This website itself — a static, trilingual personal page built
+                with plain HTML, CSS, and JavaScript, with no backend required.
+              </p>
+              <p class="card-meta" data-i18n="projects.p3Meta">Web · HTML · CSS · JS</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" data-section="plans" id="plans">
+        <div class="container">
+          <h2 data-i18n="plans.heading">Future plans</h2>
+          <div class="plans-list">
+            <div class="plan">
+              <span class="plan-num" aria-hidden="true">01</span>
+              <p data-i18n="plans.p1">
+                Deepen my engineering skills through internships in software
+                development while finishing my degree at KBTU.
+              </p>
+            </div>
+            <div class="plan">
+              <span class="plan-num" aria-hidden="true">02</span>
+              <p data-i18n="plans.p2">
+                Work on real products — I am interested in backend development,
+                system design, and eventually building a product of my own.
+              </p>
+            </div>
+            <div class="plan">
+              <span class="plan-num" aria-hidden="true">03</span>
+              <p data-i18n="plans.p3">
+                Continue learning, whether through further study or by
+                contributing to open-source projects and the local tech
+                community.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" data-section="contact" id="contact">
+        <div class="container contact-inner">
+          <h2 data-i18n="contact.heading">Contact</h2>
+          <p class="section-lead" data-i18n="contact.lead">
+            The best way to reach me is by email. I am also happy to connect
+            on professional networks.
+          </p>
+          <a class="btn btn--primary" href="mailto:naaupoakamai@gmail.com">
+            naaupoakamai@gmail.com
+          </a>
+        </div>
+      </section>
+
+      <section class="section section--muted" data-section="privacy" id="privacy">
+        <div class="container">
+          <h2 data-i18n="privacy.heading">Privacy</h2>
+          <p data-i18n="privacy.body">
+            This website is fully static: it does not collect, store, or share
+            any personal data. There are no cookies, analytics scripts, or
+            login forms. Your chosen interface language is saved only in your
+            own browser (localStorage) and never leaves your device. Links to
+            external websites and services lead to third-party resources with
+            their own privacy policies, for which I am not responsible.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p data-i18n="footer.line">© 2026 Abilda Azamat. Built with plain HTML, CSS, and JavaScript.</p>
+        <a href="#intro" class="to-top" data-i18n="footer.top">Back to top</a>
+      </div>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
